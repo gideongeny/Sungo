@@ -1,0 +1,45 @@
+:root {
+    --body: #0f172a;
+    --black: #000;
+    --white: #fff;
+    --theme: #fbbf24;
+    /* Amber 400 */
+    --theme2: #d97706;
+    /* Amber 600 */
+    --header: #f1f5f9;
+    /* Slate 100 */
+    --text: #94a3b8;
+    /* Slate 400 */
+    --text-2: #cbd5e1;
+    /* Slate 300 */
+    --border: #334155;
+    /* Slate 700 */
+    --border2: #475569;
+    /* Slate 600 */
+    --border3: #fbbf24;
+    --bg: #1e293b;
+    /* Slate 800 */
+    --bg2: #0f172a;
+    /* Slate 900 */
+    --bg3: rgba(255, 255, 255, 0.05);
+    --box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    --box-shadow-2: 0px 10px 30px rgba(251, 191, 36, 0.2);
+}
+
+// Theme Color - Defualt Colors
+$black: var(--black);
+$white: var(--white);
+$theme-color: var(--theme);
+$theme-color-2: var(--theme2);
+$text-color: var(--text);
+$text-color-2: var(--text-2);
+$header-color: var(--header);
+$button-color: var(--button);
+$border-color: var(--border);
+$border-color-2: var(--border2);
+$border-color-3: var(--border3);
+$bg-color: var(--bg);
+$bg-color-2: var(--bg2);
+$bg-color-3: var(--bg3);
+$shadow: var(--box-shadow);
+$shadow-2: var(--box-shadow-2);
